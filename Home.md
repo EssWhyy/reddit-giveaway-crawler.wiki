@@ -1,5 +1,3 @@
-Welcome to the reddit-giveaway-crawler wiki!
-
 Made using the PRAW and XLUTILS modules in Python 3. A simple regex search web scraper which collects data from a site with many giveaway contest posts (r/giveaways) and organises them into a spreadsheet. Made so that I can efficiently enter the relevant applicable contests to win the stuff I want.
 
 It filters out only entries with a certain location tag, and for a certain deadline as indicated on the post title. It then quotes the title, contest url, deadline date - entry by entry into the sheet.
